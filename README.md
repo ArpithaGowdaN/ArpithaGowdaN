@@ -33,7 +33,7 @@
 
 ```yaml
 astronaut_in_making : "Arpitha Gowda N"
-base_station        : "Bengaluru, India 🇮🇳 | 2nd Year EEE Undergrad"
+base_station        : "Bengaluru, India 🇮🇳 | 3rd Year EEE Undergrad"
 leadership          : "GDG Lead — AI/ML & Robotics"
 primary_trajectory  : "Guidance, Navigation & Control (GNC) • Space Robotics • Avionics"
 current_research    : "Spacecraft Attitude Determination via Adaptive Extended Kalman Filters (AEKF)"
